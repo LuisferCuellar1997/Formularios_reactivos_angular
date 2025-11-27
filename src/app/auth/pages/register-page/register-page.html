@@ -88,8 +88,11 @@
             placeholder="Confirmar la contraseña"
             formControlName="confirmPassword"
           />
-
-          <span class="form-text text-danger"> Las contraseñas deben de ser iguales </span>
+          @if(this.formUtils.isValidField('passwordNotEqual')){
+            <span class="form-text text-danger">
+              Las contraseñas no son iguales
+            </span>
+          }
         </div>
       </div>
 
